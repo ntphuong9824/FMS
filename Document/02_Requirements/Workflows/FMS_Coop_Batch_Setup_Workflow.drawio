@@ -1,0 +1,139 @@
+<mxfile host="65bd71144e">
+    <diagram id="fms-coop-batch-workflow" name="Coop and Batch Setup Workflow">
+        <mxGraphModel dx="1078" dy="568" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1600" background="#FFFFFF" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="col_owner" value="Farm Owner" style="swimlane;whiteSpace=wrap;html=1;startSize=40;fontSize=14;fontStyle=1;fillColor=#e1d5e7;strokeColor=#9673a6;swimlaneFillColor=#ffffff;fontColor=#333333;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="80" width="260" height="1450" as="geometry"/>
+                </mxCell>
+                <mxCell id="node_step6b" value="Trả về lỗi&#10;và lý do" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;fontSize=13;fontStyle=1;arcSize=10;" parent="col_owner" vertex="1">
+                    <mxGeometry x="50" y="770" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="col_system" value="System" style="swimlane;whiteSpace=wrap;html=1;startSize=40;fontSize=14;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;swimlaneFillColor=#ffffff;fontColor=#333333;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="80" width="260" height="1450" as="geometry"/>
+                </mxCell>
+                <mxCell id="node_start" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#333333;strokeColor=#333333;" parent="1" vertex="1">
+                    <mxGeometry x="195" y="170" width="30" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="node_step1" value="Tạo mới chuồng nuôi&#10;- Tên chuồng&#10;- Loại chuồng (gà, heo)&#10;- Sức chứa tối đa&#10;- Vị trí" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;fontSize=13;fontStyle=1;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="110" y="220" width="200" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="node_step2" value="Validate chuồng&#10;- Không trùng tên&#10;- Sức chứa lớn hơn 0&#10;- Thông tin đầy đủ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#333333;fontSize=13;fontStyle=1;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="370" y="360" width="200" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="node_step3" value="Lưu thông tin chuồng&#10;vào database" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#333333;fontSize=13;fontStyle=1;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="370" y="490" width="200" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="node_step4" value="Tạo mới lứa nuôi&#10;- Chọn chuồng&#10;- Chọn loại giống&#10;- Số lượng nhập&#10;- Ngày bắt đầu" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;fontSize=13;fontStyle=1;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="110" y="590" width="200" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="node_step5" value="Validate lứa nuôi&#10;- Chuồng còn trống&#10;- Số lượng nằm trong sức chứa&#10;- Giống hợp lệ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#333333;fontSize=13;fontStyle=1;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="370" y="720" width="200" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="node_decision1" value="&lt;font color=&quot;#000000&quot;&gt;Valid?&lt;/font&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="425" y="850" width="90" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="node_step6a" value="Lưu lứa nuôi&#10;vào database" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#333333;fontSize=13;fontStyle=1;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="370" y="960" width="200" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="node_step7" value="Cấu hình tham số lứa&#10;- Số ngày nuôi mục tiêu&#10;- Target weight&#10;- Feed conversion ratio (FCR)&#10;- Vaccine schedule" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;fontSize=13;fontStyle=1;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="110" y="1060" width="200" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="node_step8" value="Lưu cấu hình&#10;vào database" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#333333;fontSize=13;fontStyle=1;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="370" y="1210" width="200" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="node_step9" value="Gán công nhân&#10;cho chuồng/lứa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;fontSize=13;fontStyle=1;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="110" y="1310" width="200" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="node_end" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=4;" parent="1" vertex="1">
+                    <mxGeometry x="455" y="1410" width="30" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_start" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="node_start" target="node_step1" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_1_2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="node_step1" target="node_step2" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="210" y="410"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge_2_3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="node_step2" target="node_step3" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_3_4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="node_step3" target="node_step4" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="210" y="520"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge_4_5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="node_step4" target="node_step5" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="210" y="755"/>
+                            <mxPoint x="370" y="755"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge_5_decision" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="node_step5" target="node_decision1" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_decision_yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="node_decision1" target="node_step6a" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="470" y="930"/>
+                            <mxPoint x="470" y="960"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge_decision_no" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#cc0000;strokeWidth=1.5;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="node_decision1" target="node_step6b" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="310" y="880"/>
+                            <mxPoint x="310" y="880"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge_6b_4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#cc0000;strokeWidth=1.5;dashed=1;" parent="1" source="node_step6b" target="node_step4" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="90" y="880"/>
+                            <mxPoint x="90" y="640"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge_6a_7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="node_step6a" target="node_step7" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="210" y="990"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge_7_8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="node_step7" target="node_step8" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="210" y="1230"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge_8_9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="node_step8" target="node_step9" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="210" y="1250"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge_9_end" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="node_step9" target="node_end" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="210" y="1425"/>
+                            <mxPoint x="470" y="1425"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

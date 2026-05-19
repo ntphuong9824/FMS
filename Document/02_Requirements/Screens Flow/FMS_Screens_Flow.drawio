@@ -1,0 +1,180 @@
+<mxfile host="65bd71144e">
+    <diagram id="fms-screens-flow" name="FMS Screens Flow Diagrams">
+        <mxGraphModel dx="952" dy="568" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="2000" background="#FFFFFF" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" value="Farm Management System (FMS) - Screens Flow Diagrams" style="text;html=1;fontSize=20;fontStyle=1;verticalAlign=middle;align=center;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontColor=#333333;" parent="1" vertex="1">
+                    <mxGeometry x="620" y="70" width="800" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="section_owner" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#9673a6;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="460" y="194" width="540" height="570" as="geometry"/>
+                </mxCell>
+                <mxCell id="section_owner_title" value="Farm Owner / Admin Screen Flow" style="text;html=1;fontSize=16;fontStyle=1;verticalAlign=middle;align=center;fillColor=#e1d5e7;strokeColor=#9673a6;fontColor=#333333;" parent="1" vertex="1">
+                    <mxGeometry x="530" y="224" width="400" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="owner_login" value="Login Screen" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="510" y="294" width="160" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="owner_dashboard" value="Dashboard&#10;- Overview&#10;- Key Metrics&#10;- Quick Actions" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="510" y="404" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="owner_user_mgmt" value="User Management&#10;- View Users&#10;- Create/Edit Users&#10;- Assign Permissions" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="770" y="284" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="owner_category" value="Base Category Config&#10;- Animal Types&#10;- Feed Categories&#10;- Equipment Types" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="770" y="399" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="owner_coop_batch" value="Coop &amp; Batch Management&#10;- Create Coop&#10;- Configure Batch&#10;- Track Progress" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="770" y="524" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="owner_finance" value="Financial Overview&#10;- Revenue Summary&#10;- Expense Reports&#10;- Profit/Loss Analysis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="770" y="654" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="owner_reports" value="Reports &amp; Analytics&#10;- Growth Charts&#10;- Batch Yield&#10;- Operation History" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="500" y="524" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="owner_logs" value="System Logs&#10;- User Activities&#10;- Batch Events&#10;- Alerts History" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="500" y="654" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="owner_edge1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="owner_login" target="owner_dashboard" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="owner_edge2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="owner_dashboard" target="owner_reports" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="owner_edge3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="owner_reports" target="owner_logs" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="owner_edge4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="owner_dashboard" target="owner_user_mgmt" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="720" y="434"/>
+                            <mxPoint x="720" y="319"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="owner_edge5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="owner_user_mgmt" target="owner_category" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="owner_edge6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="owner_category" target="owner_coop_batch" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="owner_edge7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="owner_coop_batch" target="owner_finance" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="section_worker" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#82b366;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="1040" y="158" width="640" height="640" as="geometry"/>
+                </mxCell>
+                <mxCell id="section_worker_title" value="Livestock Worker Screen Flow" style="text;html=1;fontSize=16;fontStyle=1;verticalAlign=middle;align=center;fillColor=#d5e8d4;strokeColor=#82b366;fontColor=#333333;" parent="1" vertex="1">
+                    <mxGeometry x="1165" y="178" width="400" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="worker_login" value="Login Screen" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1280" y="235.07" width="160" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="worker_dashboard" value="Worker Dashboard&#10;- Assigned Tasks&#10;- Batch Overview&#10;- Alerts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1280" y="318" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="worker_schedule" value="Daily Schedule&#10;- Today's Tasks&#10;- Vaccination Checklist&#10;- Priority Items" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1270" y="408" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="worker_attendance" value="Attendance Check-in&#10;- Clock In/Out&#10;- Work Hours" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1480" y="318" width="180" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="worker_livestock_log" value="Livestock Log Entry&#10;- Mortality Count&#10;- Egg Count&#10;- Health Status" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1270" y="508" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="worker_feeding" value="Feeding Log&#10;- Feed Consumption&#10;- Water Intake&#10;- Medication" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1270" y="608" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="worker_inventory" value="Temporary Inventory&#10;- Stock Levels&#10;- Low Supply Alert&#10;- Request Materials" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1270" y="708" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="worker_alerts" value="Alert Notifications&#10;- Low Supply Warnings&#10;- Health Alerts&#10;- Task Reminders" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1060" y="313" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="worker_edge1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="worker_login" target="worker_dashboard" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="worker_edge2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="worker_dashboard" target="worker_schedule" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="worker_edge3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="worker_dashboard" target="worker_attendance" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="worker_edge4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="worker_schedule" target="worker_livestock_log" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="worker_edge5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="worker_livestock_log" target="worker_feeding" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="worker_edge6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="worker_feeding" target="worker_inventory" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="worker_edge7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="worker_dashboard" target="worker_alerts" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="section_accountant" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#6c8ebf;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="690" y="840" width="660" height="500" as="geometry"/>
+                </mxCell>
+                <mxCell id="section_accountant_title" value="Accountant / Storekeeper Screen Flow" style="text;html=1;fontSize=16;fontStyle=1;verticalAlign=middle;align=center;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#333333;" parent="1" vertex="1">
+                    <mxGeometry x="820" y="860" width="400" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="acc_login" value="Login Screen" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="940" y="920" width="160" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="acc_dashboard" value="Accountant Dashboard&#10;- Financial Summary&#10;- Inventory Status&#10;- Pending Tasks" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="940" y="1020" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="acc_receipt_expense" value="Receipts &amp; Expenses&#10;- Create Receipt&#10;- Record Expense&#10;- Category Tracking" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1140" y="1015" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="acc_import_export" value="Live Poultry Import/Export&#10;- Inbound Records&#10;- Outbound Sales&#10;- Transaction History" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1140" y="1230" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="acc_warehouse" value="Warehouse Management&#10;- Stock Levels&#10;- Material Tracking&#10;- Restock Alerts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="930" y="1230" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="acc_inventory_audit" value="Inventory Audit&#10;- Monthly Count&#10;- Variance Analysis&#10;- Reconciliation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="720" y="1015" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="acc_debt" value="Debt Tracking&#10;- Customer Debts&#10;- Agency Debts&#10;- Payment Schedule" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="930" y="1120" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="acc_payroll" value="Attendance &amp; Payroll&#10;- Employee Attendance&#10;- Calculate Salary&#10;- Payroll Sheet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="720" y="1120" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="acc_reports" value="Financial Reports&#10;- Actual Inventory&#10;- Debt Summary&#10;- Profit Analysis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;fontColor=#333333;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="720" y="1230" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="acc_edge1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="acc_login" target="acc_dashboard" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="acc_edge2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="acc_dashboard" target="acc_receipt_expense" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="acc_edge3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="acc_receipt_expense" target="acc_import_export" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="acc_edge4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="acc_import_export" target="acc_warehouse" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="acc_edge5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="acc_dashboard" target="acc_inventory_audit" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="acc_edge6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="acc_inventory_audit" target="acc_payroll" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="acc_edge7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="acc_payroll" target="acc_reports" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="acc_edge8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="acc_dashboard" target="acc_debt" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="acc_edge9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#333333;strokeWidth=1.5;" parent="1" source="acc_warehouse" target="acc_debt" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
